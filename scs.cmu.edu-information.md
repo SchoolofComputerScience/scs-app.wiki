@@ -1,1 +1,0 @@
-Information regarding scs.cmu.edu 
